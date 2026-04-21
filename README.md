@@ -4,7 +4,7 @@
 This project aims to predict hypertension (high blood pressure) using machine learning techniques. It analyzes patient health data and builds predictive models to classify whether a person is likely to have hypertension.
 
 ---
-
+ 
 ## Features
 - Data preprocessing and cleaning  
 - Exploratory Data Analysis (EDA)  
